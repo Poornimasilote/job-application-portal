@@ -1,0 +1,116 @@
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin:auto;
+  padding-top: 20px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 20px;        
+  border-radius: 8px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column; 
+  gap: 10px;              
+}
+
+.btn {
+  padding: 6px 12px;
+  background: #0078ff;
+  color: white;
+  border: none;
+  border-radius: 4px;  
+   margin-top: 8px; 
+   width: fit-content;
+
+}
+
+.btn-secondary {
+  padding: 6px 12px ;
+  background: transparent;
+  color: #0078ff;
+  border: 1px solid #0078ff;
+  border-radius: 4px;
+  margin-top: 8px;
+}
+
+
+.button-row {
+  display: flex;
+  gap: 20px;       
+                
+}
+
+
+.input-group {
+  margin-bottom: 14px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.input-group input,
+textarea {
+  width: 100%;
+  padding: 6px;
+  border-radius: 4px;
+  border: 1px solid #aaa;
+}
+
+.error {
+  font-size: 0.8em;
+  color: red;
+}
+
+.skill-tag {
+  background: #0078ff;
+  color: white;
+  padding: 4px 8px;
+  margin-right: 6px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+
+
+header {
+  background: white;
+  border-bottom: 1px solid #ddd;
+  padding: 14px 0;
+  margin-bottom: 20px;
+}
+
+header .container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;               /* keeps it horizontally centered */
+  display: flex;
+  flex-direction: column;     /* vertical layout */
+  align-items: center;        /* keeps content centered */
+  gap: 8px;                 /* vertical spacing */
+  font-weight: bold;
+}
+
+
+
+
+header nav {
+  margin-bottom: 10px;
+}
+header nav a {
+  margin: 0 10px;
+  color:#aaa;
+  text-decoration: underline;
+
+}
+
+header nav a:hover {
+  color:blue;
+  text-decoration: underline;
+
+}
+
